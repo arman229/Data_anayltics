@@ -1,0 +1,32 @@
+Category,Field,Value
+Contact,Name,Arman Ashraf
+Contact,Title,Backend AI Engineer
+Contact,Location,"Lahore, Pakistan"
+Contact,Email,armanashraf015@gmail.com
+Contact,Phone,+92 3021636805
+Contact,LinkedIn,https://www.linkedin.com/in/arman-ashraf/
+Contact,GitHub,https://github.com/arman229
+Skills,Technical Skills,"Python, JavaScript; FastAPI, REST APIs, AsyncIO, SQLModel, API Design, MVC Architecture; Agentic SDK, Multi-Agent Systems, RAG, NLP, Prompt Engineering; PostgreSQL, Pinecone, Vector Databases; Next.js, React, Tailwind CSS; Docker, Git, CI/CD, Linux; Effective Communication, Problem-Solving, Critical Thinking, Creativity, Time Management"
+Experience,Full-Stack Developer – AI Hairstyle Checker,"AI-powered virtual hairstyle try-on, FastAPI + Next.js, Docker"
+Experience,AI Developer – Dream Interpretation Assistant,"NLP pipelines, text-to-image and video generation"
+Experience,Full-Stack Developer – Chatbot Integration,"AI e-commerce system with RAG, visual search, order tracking"
+Experience,AI Developer & Project Founder,Multi-agent video generation system with async pipelines
+Projects,AI-Powered E-Commerce Application,"AI chatbot, RAG, visual search"
+Projects,AI Hairstyle Checker,Virtual hairstyle preview system
+Projects,Agentic AI Video Generator,Multi-agent video generation
+Projects,AI Photo Editing Companion,AI-powered photo editing tool
+Education,Degree,BS Mathematics
+Education,Institution,University of Gujrat
+Education,Dates,Sep 2018 – Nov 2022
+Education,Notes,Silver Medal for academic performance
+Certificates,Google IT Automation with Python,TRUE
+Certificates,Python for Everybody Specialization,TRUE
+Certificates,Mathematics for Machine Learning,TRUE
+Certificates,Meta Front-End Specialization,TRUE
+Certificates,Prompt Engineering for Developers,TRUE
+Certificates,Generative AI for Everyone,TRUE
+Certificates,Computational Problem Solving,TRUE
+Courses,Agentic AI Engineer,PIAIC
+Courses,AI Robotics Training,NAVTTC Pakistan
+Languages,English,Professional Proficiency
+Languages,Urdu,Native/Fluent
